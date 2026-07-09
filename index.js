@@ -2,7 +2,7 @@ const express = require("express");
 const path = require("path");
 
 const app = express();
-const PORT = 1543;
+const PORT = process.env.PORT || 1543; // Render साठी important
 
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
@@ -44,5 +44,5 @@ app.get("/users", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Server is Running on http://localhost:${PORT}`);
+  console.log(`Server is Running on port ${PORT}`);
 });
