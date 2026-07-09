@@ -3,16 +3,18 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon, index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "author": "aaaa",
   "license": "ISC",
-  "description": "",
+  "description": "BMI Calculator using Node.js, Express and EJS",
   "dependencies": {
     "ejs": "^3.1.10",
-    "express": "^5.1.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.9"
   },
-  "devDependencies": {},
   "keywords": []
 }
